@@ -1,0 +1,20 @@
+{
+  "exp": "cifar10_sign_flip_a0.1_m20_fedavg_s456",
+  "final_acc": 0.1,
+  "last10_acc_mean": 0.1,
+  "last10_acc_std": 0.0,
+  "best_acc": 0.222,
+  "last5_loss_mean": NaN,
+  "malicious_ids": [
+    12,
+    13,
+    15,
+    18
+  ],
+  "wall_time_s": 134.18351205298677,
+  "mean_round_time_s": 2.6834685478173195,
+  "mean_t_train_s": 2.5925370884500443,
+  "mean_t_server_s": 0.0001067858375608921,
+  "mean_t_monitor_s": 1.8069986253976822e-05,
+  "mean_t_aggregate_s": 0.0007077083643525838
+}

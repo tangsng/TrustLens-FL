@@ -1,0 +1,4 @@
+"""Requirements for TrustLens-FL experiments (tested with torch 2.10.0+cu128 on Python 3.10)."""
+torch>=2.0        # torch.func (vmap / functional_call / grad) requires >= 2.0
+torchvision
+numpy

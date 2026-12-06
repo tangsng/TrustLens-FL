@@ -1,0 +1,21 @@
+{
+  "exp": "cifar10_dba_a0.5_m20_multikrum_s789",
+  "final_acc": 0.5874,
+  "last10_acc_mean": 0.56597,
+  "last10_acc_std": 0.011459061916230319,
+  "best_acc": 0.5874,
+  "last5_loss_mean": 1.1734336474609375,
+  "malicious_ids": [
+    2,
+    3,
+    17,
+    18
+  ],
+  "wall_time_s": 330.3737877700478,
+  "mean_round_time_s": 6.607293438185007,
+  "mean_t_train_s": 6.375181783214211,
+  "mean_t_server_s": 9.189125150442123e-05,
+  "mean_t_monitor_s": 1.47257000207901e-05,
+  "mean_t_aggregate_s": 0.005648297015577555,
+  "last10_asr_mean": 0.08880000077188015
+}

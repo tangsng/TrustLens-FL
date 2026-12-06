@@ -1,0 +1,29 @@
+{
+  "exp": "cifar10_sign_flip_a0.5_m20_trustlens_s2025",
+  "final_acc": 0.6062,
+  "last10_acc_mean": 0.58604,
+  "last10_acc_std": 0.012469178000173059,
+  "best_acc": 0.6062,
+  "last5_loss_mean": 1.129838427734375,
+  "malicious_ids": [
+    11,
+    12,
+    13,
+    18
+  ],
+  "wall_time_s": 139.03917624335736,
+  "mean_round_time_s": 2.7790687479265035,
+  "mean_t_train_s": 2.672083624918014,
+  "mean_t_server_s": 0.0001231803745031357,
+  "mean_t_monitor_s": 0.009967503119260073,
+  "mean_t_aggregate_s": 0.001729507502168417,
+  "det_precision": 0.951048951048951,
+  "det_recall": 0.68,
+  "det_f1": 0.7930029154518952,
+  "benign_exclusion_rate": 0.00875,
+  "strategy_counts": {
+    "A0_fedavg": 1,
+    "A1_trust_weighted": 49,
+    "A2_median": 0
+  }
+}

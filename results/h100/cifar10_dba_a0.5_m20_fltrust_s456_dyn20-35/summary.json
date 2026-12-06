@@ -1,0 +1,21 @@
+{
+  "exp": "cifar10_dba_a0.5_m20_fltrust_s456_dyn20-35",
+  "final_acc": 0.5754,
+  "last10_acc_mean": 0.5782700000000001,
+  "last10_acc_std": 0.011483644891758035,
+  "best_acc": 0.6005,
+  "last5_loss_mean": 1.14659201171875,
+  "malicious_ids": [
+    5,
+    16,
+    17,
+    19
+  ],
+  "wall_time_s": 71.42280946113169,
+  "mean_round_time_s": 1.428161023017019,
+  "mean_t_train_s": 1.2804218607582152,
+  "mean_t_server_s": 0.09037833312526346,
+  "mean_t_monitor_s": 1.527557149529457e-05,
+  "mean_t_aggregate_s": 0.0017501794174313546,
+  "last10_asr_mean": 0.06363333426415921
+}

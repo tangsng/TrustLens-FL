@@ -1,0 +1,20 @@
+{
+  "exp": "fmnist_label_flip_a0.5_m20_median_s123",
+  "final_acc": 0.8374,
+  "last10_acc_mean": 0.82969,
+  "last10_acc_std": 0.00448295661366469,
+  "best_acc": 0.8374,
+  "last5_loss_mean": 0.47778867065429687,
+  "malicious_ids": [
+    0,
+    8,
+    13,
+    14
+  ],
+  "wall_time_s": 117.17828112002462,
+  "mean_round_time_s": 2.3433577404823156,
+  "mean_t_train_s": 2.292979457145557,
+  "mean_t_server_s": 0.0001206123549491167,
+  "mean_t_monitor_s": 1.8088091164827346e-05,
+  "mean_t_aggregate_s": 0.0009150296822190285
+}
